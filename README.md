@@ -42,7 +42,9 @@ I enjoy learning new technologies, solving problems, and improving my technical 
 - Explore internship opportunities
 - Continuously learn and improve
 
+## Connect With Me
 
+`https://www.linkedin.com/in/mageshwaran-p-34869237a/
 
 ---
 
