@@ -44,7 +44,7 @@ I enjoy learning new technologies, solving problems, and improving my technical 
 
 ## Connect With Me
 
-`https://www.linkedin.com/in/mageshwaran-p-34869237a/
+https://www.linkedin.com/in/mageshwaran-p-34869237a/
 
 ---
 
